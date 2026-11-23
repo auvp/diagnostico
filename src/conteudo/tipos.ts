@@ -120,6 +120,8 @@ export interface Conteudo {
       nota: string;
     };
     imprensa: string;
+    /** linha acima do prêmio, no fim do resultado */
+    escola: string;
     premio: string;
     aviso: string;
     refazer: string;

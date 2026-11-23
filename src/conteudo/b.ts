@@ -31,7 +31,7 @@ const telas: Telas = {
   idade: { ...A.telas.idade },
   aporte: {
     ...A.telas.aporte,
-    sub: "Use o número real. Nossos consultores planejam com fatos.",
+    sub: "Use o número real. Nossos especialistas planejam com fatos.",
     insight: "Aportes menores e regulares, reinvestidos, tendem a render mais que aportes grandes e esporádicos.",
   },
   patrimonio: {
@@ -42,7 +42,7 @@ const telas: Telas = {
   },
   imoveis: {
     ...A.telas.imoveis,
-    sub: "Casa própria conta. No resultado, mostramos uma comparação que nossos consultores fazem em toda análise patrimonial.",
+    sub: "Casa própria conta. No resultado, vamos te mostrar uma comparação que fazemos em toda análise patrimonial.",
     confianca: "Analisamos o patrimônio completo, com os imóveis.",
     insight: "Imóvel é patrimônio, mas é pouco líquido. Contar com ele para imprevistos costuma sair caro.",
   },
@@ -62,7 +62,8 @@ const telas: Telas = {
   momento: {
     ...A.telas.momento,
     sub: "Essa resposta muda os passos do seu plano.",
-    confianca: "Se não fizer sentido para você, devolvemos 100% do seu dinheiro.",
+    // a linha de devolução saiu (PDF de 23/11, como na A)
+    confianca: "",
     insight: "Quem investe sozinho costuma pagar taxas invisíveis no banco. Muitas vezes, o primeiro ganho é parar de perder.",
   },
   conhecimento: {

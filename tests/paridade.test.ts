@@ -5,6 +5,7 @@ import type { Conhecimento, Momento, Objetivo, Preocupacao, Respostas } from "@/
 import { aplicaPasso, arredonda, paraValor } from "@/lib/diagnostico/valores";
 import { conteudoA } from "@/conteudo/a";
 import { montarTextos } from "@/conteudo/montar";
+import { corrigeA } from "./correcoes-a";
 import { v6 } from "./v6-original";
 
 /* Gera respostas pseudoaleatórias cobrindo as faixas que mudam regras. */
@@ -45,7 +46,8 @@ describe("paridade com a v6", () => {
     for (let i = 0; i < 5000; i++) {
       const d = amostra(r);
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const o = v6({ ...d }) as any;
+      // textos da v6 com as mudanças que a A fez de propósito (tests/correcoes-a.ts)
+      const o = corrigeA(v6({ ...d })) as any;
       const res = calcular(d);
       const t = montarTextos(res, conteudoA, d.nome, d.objetivo);
       const ctx = JSON.stringify(d);

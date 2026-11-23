@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { conteudoA } from "@/conteudo/a";
 import { conteudoB } from "@/conteudo/b";
 
 /** Percorre todos os textos (chamando as funções com valores de exemplo). */
@@ -12,6 +13,9 @@ function textos(v: unknown, caminho = ""): [string, string][] {
 
 const todos = textos(conteudoB);
 const achados = (re: RegExp) => todos.filter(([, s]) => re.test(s)).map(([c, s]) => `${c}: ${s}`);
+
+// desde o PDF de 23/11 a A também não usa travessão
+it("versão A não usa travessão", () => expect(textos(conteudoA).filter(([, s]) => /—/.test(s))).toEqual([]));
 
 describe("copy da versão B segue o manual de tom e voz", () => {
   it("não usa travessão", () => expect(achados(/—/)).toEqual([]));

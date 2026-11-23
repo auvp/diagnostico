@@ -75,6 +75,18 @@ Vieram do PDF "Correções Diagnóstico Financeiro" e valem para as duas versõe
 - Resultado no tema escuro: o quadro do número e o do botão final ficam claros sobre o preto.
 - Devolução no selo da tela 9 e na nota do botão final: "Se você não ficar satisfeito, nós devolvemos 100% do seu dinheiro após a emissão do certificado!"
 
+## Revisão de 23/11 (PDF do Miguel Peterson)
+
+A revisão foi feita na versão A, que perdeu todos os travessões e teve textos ajustados. Os pontos que também existiam na B foram levados para ela:
+
+- Tela 3: "Nossos consultores" passou a ser "Nossos especialistas", e saiu a linha "Eleita 2x a melhor consultoria do Brasil pelo BTG Pactual."
+- Tela 5: "vamos te mostrar uma comparação que fazemos em toda análise patrimonial".
+- Tela 7: saiu a linha de devolução do dinheiro.
+- Tela 9: a confiança passou a ser "A maior escola de investimentos do Brasil".
+- Fim do resultado: entrou "A maior escola de investimentos do Brasil" acima do prêmio do BTG.
+
+Os textos que a B já tinha reescrito do seu jeito (telas 7 e 8 e a frase do número) ficaram como estavam.
+
 ## Eventos novos (só na B)
 
 - `convite_show`, quando o convite aparece.

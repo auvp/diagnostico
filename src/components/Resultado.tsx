@@ -420,6 +420,7 @@ export function Resultado({
             </a>
           ))}
         </div>
+        <p className="escola">{r.escola}</p>
         <Rich as="p" className="premio" html={r.premio} />
       </Revela>
 

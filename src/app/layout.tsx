@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anek_Latin, Roboto, Sora } from "next/font/google";
+import { conteudoA } from "@/conteudo/a";
 import "./globals.css";
 
 const anek = Anek_Latin({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--f-anek", display: "swap" });
@@ -7,7 +8,7 @@ const roboto = Roboto({ subsets: ["latin"], weight: ["400", "500", "700"], varia
 const sora = Sora({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--f-sora", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "AUVP — Diagnóstico patrimonial",
+  title: conteudoA.marca.titulo,
   description: "Responda algumas perguntas e receba o seu plano.",
 };
 

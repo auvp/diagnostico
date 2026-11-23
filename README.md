@@ -4,7 +4,7 @@ Redesign do Diagnóstico (diagnostico.auvp.com.br) com a identidade da AUVP Esco
 
 São duas versões:
 
-- **`/` (versão A):** mesmo fluxo, mesmas perguntas, mesmas regras e mesmos textos da v6 que está no ar, com o visual novo. O "Toque para revelar" saiu.
+- **`/` (versão A):** mesmo fluxo, mesmas perguntas e mesmas regras da v6 que está no ar, com o visual novo. Os textos são os da v6 com as revisões de 16/11 e 23/11 (sem travessões, entre outras). Os pares v6 → A do resultado estão em `tests/correcoes-a.ts`. O "Toque para revelar" saiu.
 - **`/b` (versão B):** proposta de copy e de fluxo, com cada mudança justificada em [docs/versao-b.md](docs/versao-b.md).
 
 A versão atual ficou guardada em [referencia/](referencia/): o HTML original e um mapa de todas as telas, textos e regras.
