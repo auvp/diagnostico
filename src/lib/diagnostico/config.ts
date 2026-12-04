@@ -9,7 +9,7 @@ export const WA_URL = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&te
 /** Versão do payload e dos eventos. Mantida em v6 para não quebrar o mapeamento do n8n. */
 export const VERSAO = "v6";
 
-export const PREMISSAS: Premissas = { ret: 0.1425, infl: 0.045, aluguel: 0.004 };
+export const PREMISSAS: Premissas = { ret: 0.1375, infl: 0.045, aluguel: 0.004 };
 /** Fração do aluguel bruto que sobra após IR, vacância e custos. */
 export const ALUGUEL_LIQUIDO = 0.78;
 

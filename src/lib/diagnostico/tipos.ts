@@ -45,7 +45,7 @@ export interface Respostas {
 }
 
 export interface Premissas {
-  /** rentabilidade ao ano, em fração (0.1425 = 14,25%) */
+  /** rentabilidade ao ano, em fração (0.1375 = 13,75%) */
   ret: number;
   infl: number;
   /** aluguel bruto ao mês, em fração do valor do imóvel */
