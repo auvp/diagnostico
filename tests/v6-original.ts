@@ -5,9 +5,12 @@
  * estão como no original. Serve só de gabarito para o teste de paridade.
  */
 
+import { PREMISSAS } from "@/lib/diagnostico/config";
+
 export function v6(data) {
   var out = {};
-  var p = { ret: 0.1425, infl: 0.045, aluguel: 0.004 };
+  // a v6 fixava { ret: 0.1425, infl: 0.045, aluguel: 0.004 }; a regra é a mesma, só a Selic acompanha a config
+  var p = { ...PREMISSAS };
   function fmt(n) { return 'R$ ' + Math.round(n).toLocaleString('pt-BR'); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function isPatrimonial() { return (data.patrimonio + data.imoveis) >= 5000000 || data.patrimonio >= 1000000; }

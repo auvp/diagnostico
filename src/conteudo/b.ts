@@ -37,7 +37,7 @@ const telas: Telas = {
   patrimonio: {
     ...A.telas.patrimonio,
     sub: "Some renda fixa, fundos, ações, previdência e cripto. Um valor aproximado já basta. Esse dado fica sob sigilo e serve só para calcular o seu plano.",
-    // 2% a.a. sobre a carteira deste diagnóstico (Selic 14,25%) por 30 anos: ~41% a menos no final
+    // 2% a.a. sobre a carteira deste diagnóstico (Selic 13,75%) por 30 anos: ~41% a menos no final
     insight: "Uma taxa de 2% ao ano parece pouco, mas em 30 anos pode levar cerca de 40% do patrimônio final.",
   },
   imoveis: {
